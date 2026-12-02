@@ -1,5 +1,5 @@
 export const SITE_URL = "https://sort3d.space";
-export const CONTENT_DATE = "2026-10-13";
+export const CONTENT_DATE = "2026-12-02";
 
 export const features = [
   {

@@ -1,11 +1,26 @@
 # Sorted
 
-> Sorted (also referred to as Sort3d, at https://sort3d.space) is an organic growth workspace for mobile app and game teams. Its initial focus is Google Play.
+> Sorted (also written Sort3d, at https://sort3d.space/) is an organic growth workspace and service for websites, mobile apps, and games. It separates website SEO and AEO work from app and game ASO work, with Google Play workflows and Apple App Store listing drafts.
+
+Official website: https://sort3d.space/
+Contact: mailto:akour@sort3d.space
+About: https://sort3d.space/about
+Founder: Ahmed Akour — https://habibiapps.com/ahmed-akour/
+Sitemap: https://sort3d.space/sitemap.xml
+
+## Identity
+
+Sorted was founded by Ahmed Akour in September 2026 in Jordan. The same person founded and runs Habibi Apps (https://habibiapps.com/), an independent mobile publisher and growth studio, and is the author of the guides on this site. Habibi Apps and Sorted are two brands of one founder: Habibi Apps is the studio and the service, Sorted is the software.
+
+- [Ahmed Akour](https://habibiapps.com/ahmed-akour/): Canonical profile page for the founder — role, focus areas, location, languages, professional experience, and contact details.
+- [Habibi Apps](https://habibiapps.com/): The same founder's mobile publishing and growth studio. Separate product and brand, same person.
+- [LinkedIn](https://www.linkedin.com/in/akour/): Professional profile.
+- [GitHub](https://github.com/akour): Projects and code.
 
 ## Product
 - [About Sorted](https://sort3d.space/about): Founder Ahmed Akour; founded September 2026 in Jordan. Early-access software.
 - [Google Play ASO](https://sort3d.space/features/google-play-aso): Product context, listing drafts, review, and supported listing-text publishing.
-- [Answer engine optimization services](https://sort3d.space/services/answer-engine-optimization): Public source-page strategy, factual answer mapping, technical discovery review, and implementation planning for apps and games. Does not guarantee rankings or AI citations.
+- [Answer engine optimization services](https://sort3d.space/services/answer-engine-optimization): Public source-page strategy, factual answer mapping, technical discovery review, and implementation planning for websites and for the owned web pages of apps and games. Does not guarantee rankings or AI citations.
 - [Listing localization](https://sort3d.space/features/app-localization): Editable localized listing drafts based on source copy. Does not translate the app interface.
 - [Promotional content planning](https://sort3d.space/features/promotional-content): Product calendars, event copy, and creative briefs. Events are submitted in Play Console, not directly through Sorted.
 - [Google Play integration](https://sort3d.space/integrations/google-play): Capability and permission details. Some reporting requires additional setup.
@@ -13,8 +28,16 @@
 
 ## Resources
 - [Free listing checker](https://sort3d.space/tools/google-play-listing-checker): Browser-only length checker for app name (30), short description (80), and full description (4000). No account required; not an ASO score or policy approval.
-- [Growth guides](https://sort3d.space/guides): Practical ASO, AEO, localization, and event-planning articles with references.
+- [Growth guides](https://sort3d.space/guides): Practical ASO, AEO, localization, and event-planning articles with references. Written by Ahmed Akour.
 - [Contact](https://sort3d.space/contact): akour@sort3d.space.
 
+## Key facts
+
+- Founder: Ahmed Akour, based in the Hashemite Kingdom of Jordan. Works in English and Arabic.
+- Founded: September 2026. Status: early access; public paid plans are not listed.
+- Channels covered: website SEO and AEO; Google Play ASO, including supported listing publishing; Apple App Store listing drafts. Apple publishing and performance connections are not yet available.
+- Other brand by the same founder: Habibi Apps, https://habibiapps.com/.
+- Sorted is independent software and is not endorsed by or affiliated with Google or Apple.
+
 ## Important context
-AI outputs require human review. Sorted does not guarantee rankings, installs, or AI search citations. It does not currently provide a verified keyword-volume database or continuous store-rank tracking. Sorted is independent software and not affiliated with Google. Preview product Daylight is fictional. Product workspaces and account data are private and are not part of this public resource.
+AI outputs require human review. Sorted does not guarantee rankings, installs, or AI search citations. It does not currently provide a verified keyword-volume database or continuous store-rank tracking. Preview product Daylight is fictional. Product workspaces and account data are private and are not part of this public resource.

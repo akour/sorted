@@ -44,7 +44,7 @@ export function CTA({ title = "Your next growth move starts here.", text = "Brin
 }
 
 export function FAQ({ items }: { items: string[][] }) {
-  return <section className="m-container m-faq m-section"><div><SectionLabel>GOOD QUESTIONS</SectionLabel><h2>A little clarity<br />before you start.</h2><Link className="m-text-link" href="/contact">Ask us something else <ArrowUpRight size={16} /></Link></div><div>{items.map(([question, answer]) => <details key={question}><summary>{question}<Plus size={18} /></summary><p>{answer}</p></details>)}</div></section>;
+  return <><JsonLd data={{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: items.map(([question, answer]) => ({ "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer } })) }} /><section className="m-container m-faq m-section"><div><SectionLabel>GOOD QUESTIONS</SectionLabel><h2>A little clarity<br />before you start.</h2><Link className="m-text-link" href="/contact">Ask us something else <ArrowUpRight size={16} /></Link></div><div>{items.map(([question, answer]) => <details key={question}><summary>{question}<Plus size={18} /></summary><p>{answer}</p></details>)}</div></section></>;
 }
 
 export function JsonLd({ data }: { data: unknown }) {
@@ -55,4 +55,21 @@ export function Breadcrumbs({ items }: { items: { name: string; path?: string }[
   return <nav aria-label="Breadcrumb" className="m-breadcrumb"><Link href="/">Home</Link>{items.map((item, i) => <span key={i}><span aria-hidden="true">/</span>{item.path ? <Link href={item.path}>{item.name}</Link> : <span aria-current="page">{item.name}</span>}</span>)}</nav>;
 }
 
-export const organization = { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: "Sorted", alternateName: "Sort3d", url: SITE_URL, logo: `${SITE_URL}/favicon.svg`, description: "An organic growth workspace and AEO service for mobile app and game teams.", knowsAbout: ["Google Play app store optimization", "Answer engine optimization", "Generative engine optimization", "App store listing localization", "Mobile game promotional content"], foundingDate: "2026-09", founder: { "@type": "Person", name: "Ahmed Akour" }, email: "akour@sort3d.space", sameAs: ["https://github.com/akour/sorted"] };
+export const person = {
+  "@type": "Person",
+  "@id": `${SITE_URL}/#ahmed-akour`,
+  name: "Ahmed Akour",
+  url: "https://habibiapps.com/ahmed-akour/",
+  jobTitle: "Founder",
+  description: "Ahmed Akour is a mobile product marketing and app store optimization (ASO) specialist based in Jordan. He founded Sorted (sort3d.space) in September 2026, and also founds and runs Habibi Apps, an independent mobile publisher and growth studio.",
+  email: "akour@sort3d.space",
+  knowsAbout: ["App store optimization", "Answer engine optimization", "Generative engine optimization", "App store listing localization", "Mobile growth"],
+  knowsLanguage: ["en", "ar"],
+  nationality: { "@type": "Country", name: "Jordan" },
+  address: { "@type": "PostalAddress", addressCountry: "JO" },
+  worksFor: { "@id": `${SITE_URL}/#organization` },
+  affiliation: { "@type": "Organization", "@id": "https://habibiapps.com/#organization", name: "Habibi Apps", url: "https://habibiapps.com/" },
+  sameAs: ["https://habibiapps.com/ahmed-akour/", "https://www.linkedin.com/in/akour/", "https://github.com/akour"],
+};
+
+export const organization = { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: "Sorted", alternateName: "Sort3d", url: SITE_URL, logo: `${SITE_URL}/favicon.svg`, description: "An organic growth workspace and service for website SEO and AEO and for mobile app and game ASO. Founded by Ahmed Akour, who also runs the Habibi Apps studio.", knowsAbout: ["Website search engine optimization", "Google Play app store optimization", "Apple App Store listing drafts", "Answer engine optimization", "Generative engine optimization", "App store listing localization", "Mobile game promotional content"], foundingDate: "2026-09", foundingLocation: { "@type": "Country", name: "Jordan" }, address: { "@type": "PostalAddress", addressCountry: "JO" }, founder: { "@id": `${SITE_URL}/#ahmed-akour` }, email: "akour@sort3d.space", contactPoint: { "@type": "ContactPoint", contactType: "product and early access enquiries", email: "akour@sort3d.space", availableLanguage: ["English", "Arabic"] }, sameAs: ["https://habibiapps.com/", "https://www.linkedin.com/in/akour/", "https://github.com/akour", "https://github.com/akour/sorted"] };

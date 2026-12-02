@@ -1,6 +1,6 @@
 import Link from "@/components/marketing/public-link";
 import { ArrowRight, ArrowUpRight, Check } from "lucide-react";
-import { Breadcrumbs, CTA, FAQ, JsonLd, SectionLabel, SiteShell, organization } from "@/components/marketing/site-shell";
+import { Breadcrumbs, CTA, FAQ, JsonLd, SectionLabel, SiteShell, organization, person } from "@/components/marketing/site-shell";
 import { SITE_URL } from "@/lib/marketing-content";
 import { breadcrumbData, publicMetadata } from "@/lib/marketing-seo";
 
@@ -25,6 +25,7 @@ export default function AnswerEngineOptimizationServicePage() {
       "@context": "https://schema.org",
       "@graph": [
         organization,
+        person,
         {
           "@type": "Service",
           "@id": `${serviceUrl}#service`,
