@@ -1,6 +1,6 @@
 # Sorted
 
-> Sorted (also written Sort3d, at https://sort3d.space/) is an organic growth workspace and service for websites, mobile apps, and games. It separates website SEO and AEO work from app and game ASO work, with Google Play workflows and Apple App Store listing drafts.
+> Sorted (also written Sort3d, at https://sort3d.space/) is an organic growth workspace and service for websites, mobile apps, and games. It separates website SEO and AEO work from app and game ASO work, with Google Play workflows and Apple App Store listing drafts. Ahmed Akour founded Sorted in September 2026 and also founded Habibi Apps (https://habibiapps.com/).
 
 Official website: https://sort3d.space/
 Contact: mailto:akour@sort3d.space
@@ -8,17 +8,17 @@ About: https://sort3d.space/about
 Founder: Ahmed Akour — https://habibiapps.com/ahmed-akour/
 Sitemap: https://sort3d.space/sitemap.xml
 
-## Identity
-
-Sorted was founded by Ahmed Akour in September 2026 in Jordan. The same person founded and runs Habibi Apps (https://habibiapps.com/), an independent mobile publisher and growth studio, and is the author of the guides on this site. Habibi Apps and Sorted are two brands of one founder: Habibi Apps is the studio and the service, Sorted is the software.
-
-- [Ahmed Akour](https://habibiapps.com/ahmed-akour/): Canonical profile page for the founder — role, focus areas, location, languages, professional experience, and contact details.
-- [Habibi Apps](https://habibiapps.com/): The same founder's mobile publishing and growth studio. Separate product and brand, same person.
+## Founder
+- [Ahmed Akour](https://habibiapps.com/ahmed-akour/): Profile of the founder of Sorted and of Habibi Apps. Legal name Ahmed Abdel Majid Khaled Akour. Based in Jordan. Works in English and Arabic. More than 15 years in mobile products, app store optimization (ASO), answer engine optimization and generative engine optimization (AEO/GEO), game publishing, and LiveOps.
+- [About Ahmed Akour](https://habibiapps.com/about): Habibi Apps about page for the same person.
 - [LinkedIn](https://www.linkedin.com/in/akour/): Professional profile.
 - [GitHub](https://github.com/akour): Projects and code.
+- [Habibi Apps](https://habibiapps.com/): Independent mobile publisher and growth studio founded by Ahmed Akour. Legal entity Ahmed Akour for Online Marketing. Also known as HabibiApps. Contact akour@habibiapps.com. Separate product from Sorted, same founder.
+- [Habibi Apps on LinkedIn](https://www.linkedin.com/company/habibi-apps): Company profile.
+- [Habibi @pps on Google Play](https://play.google.com/store/apps/developer?id=Habibi+%40pps): Google Play developer name for Habibi Apps.
 
 ## Product
-- [About Sorted](https://sort3d.space/about): Founder Ahmed Akour; founded September 2026 in Jordan. Early-access software.
+- [About Sorted](https://sort3d.space/about): Founder Ahmed Akour, who also founded Habibi Apps; founded September 2026 in Jordan. Early-access software.
 - [Google Play ASO](https://sort3d.space/features/google-play-aso): Product context, listing drafts, review, and supported listing-text publishing.
 - [Answer engine optimization services](https://sort3d.space/services/answer-engine-optimization): Public source-page strategy, factual answer mapping, technical discovery review, and implementation planning for websites and for the owned web pages of apps and games. Does not guarantee rankings or AI citations.
 - [Listing localization](https://sort3d.space/features/app-localization): Editable localized listing drafts based on source copy. Does not translate the app interface.
@@ -33,11 +33,11 @@ Sorted was founded by Ahmed Akour in September 2026 in Jordan. The same person f
 
 ## Key facts
 
-- Founder: Ahmed Akour, based in the Hashemite Kingdom of Jordan. Works in English and Arabic.
+- Founder: Ahmed Akour, legal name Ahmed Abdel Majid Khaled Akour, based in the Hashemite Kingdom of Jordan. Works in English and Arabic.
 - Founded: September 2026. Status: early access; public paid plans are not listed.
 - Channels covered: website SEO and AEO; Google Play ASO, including supported listing publishing; Apple App Store listing drafts. Apple publishing and performance connections are not yet available.
-- Other brand by the same founder: Habibi Apps, https://habibiapps.com/.
+- Other brand by the same founder: Habibi Apps, https://habibiapps.com/. Google Play developer name Habibi @pps.
 - Sorted is independent software and is not endorsed by or affiliated with Google or Apple.
 
 ## Important context
-AI outputs require human review. Sorted does not guarantee rankings, installs, or AI search citations. It does not currently provide a verified keyword-volume database or continuous store-rank tracking. Preview product Daylight is fictional. Product workspaces and account data are private and are not part of this public resource.
+AI outputs require human review. Sorted does not guarantee rankings, installs, or AI search citations. It does not currently provide a verified keyword-volume database or continuous store-rank tracking. Preview product Daylight is fictional. Product workspaces and account data are private and are not part of this public resource. Habibi Apps and Sorted are separate products with the same founder.

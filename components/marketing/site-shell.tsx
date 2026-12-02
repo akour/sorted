@@ -1,6 +1,7 @@
 import Link from "@/components/marketing/public-link";
 import { ArrowUpRight, ArrowRight, Menu, Plus } from "lucide-react";
-import { SITE_URL } from "@/lib/marketing-content";
+
+export { organization, person } from "@/lib/public-entity";
 
 export function Brand() {
   return <Link className="m-brand" href="/" aria-label="Sorted home"><span className="m-mark" aria-hidden="true"><i /><i /><i /></span>sorted<span className="m-brand-dot">.</span></Link>;
@@ -26,7 +27,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
       </nav></details>
     </div></header>
     <main id="main-content">{children}</main>
-    <footer className="m-footer"><div className="m-container"><div className="m-footer-grid"><div><Brand /><p>A little more clarity.<br />A better next move.</p><a href="mailto:akour@sort3d.space">Talk to the founder <ArrowUpRight size={14} /></a></div>
+    <footer className="m-footer"><div className="m-container"><div className="m-footer-grid"><div><Brand /><p>A little more clarity.<br />A better next move.</p><a href="mailto:akour@sort3d.space">Talk to the founder <ArrowUpRight size={14} /></a><a href="https://habibiapps.com/">Habibi Apps <ArrowUpRight size={14} /></a><a href="https://www.linkedin.com/in/akour/">Founder on LinkedIn <ArrowUpRight size={14} /></a></div>
       <div><h2>Product</h2><Link href="/services/answer-engine-optimization">AEO services</Link><Link href="/features/google-play-aso">Google Play ASO</Link><Link href="/features/app-localization">Listing localization</Link><Link href="/features/promotional-content">Promotional content</Link><Link href="/integrations/google-play">Google Play connection</Link></div>
       <div><h2>Resources</h2><Link href="/guides">Growth guides</Link><Link href="/tools/google-play-listing-checker">Free listing checker</Link><Link href="/guides/answer-engine-optimization-mobile-apps">AEO guide</Link><Link href="/guides/google-play-aso-checklist">ASO checklist</Link><Link href="/guides/localize-google-play-listing">Localization guide</Link></div>
       <div><h2>Sorted</h2><Link href="/about">Our story</Link><Link href="/pricing">Early access</Link><Link href="/contact">Contact</Link><a href="/workspace">Open workspace</a></div></div>
@@ -55,21 +56,3 @@ export function Breadcrumbs({ items }: { items: { name: string; path?: string }[
   return <nav aria-label="Breadcrumb" className="m-breadcrumb"><Link href="/">Home</Link>{items.map((item, i) => <span key={i}><span aria-hidden="true">/</span>{item.path ? <Link href={item.path}>{item.name}</Link> : <span aria-current="page">{item.name}</span>}</span>)}</nav>;
 }
 
-export const person = {
-  "@type": "Person",
-  "@id": `${SITE_URL}/#ahmed-akour`,
-  name: "Ahmed Akour",
-  url: "https://habibiapps.com/ahmed-akour/",
-  jobTitle: "Founder",
-  description: "Ahmed Akour is a mobile product marketing and app store optimization (ASO) specialist based in Jordan. He founded Sorted (sort3d.space) in September 2026, and also founds and runs Habibi Apps, an independent mobile publisher and growth studio.",
-  email: "akour@sort3d.space",
-  knowsAbout: ["App store optimization", "Answer engine optimization", "Generative engine optimization", "App store listing localization", "Mobile growth"],
-  knowsLanguage: ["en", "ar"],
-  nationality: { "@type": "Country", name: "Jordan" },
-  address: { "@type": "PostalAddress", addressCountry: "JO" },
-  worksFor: { "@id": `${SITE_URL}/#organization` },
-  affiliation: { "@type": "Organization", "@id": "https://habibiapps.com/#organization", name: "Habibi Apps", url: "https://habibiapps.com/" },
-  sameAs: ["https://habibiapps.com/ahmed-akour/", "https://www.linkedin.com/in/akour/", "https://github.com/akour"],
-};
-
-export const organization = { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: "Sorted", alternateName: "Sort3d", url: SITE_URL, logo: `${SITE_URL}/favicon.svg`, description: "An organic growth workspace and service for website SEO and AEO and for mobile app and game ASO. Founded by Ahmed Akour, who also runs the Habibi Apps studio.", knowsAbout: ["Website search engine optimization", "Google Play app store optimization", "Apple App Store listing drafts", "Answer engine optimization", "Generative engine optimization", "App store listing localization", "Mobile game promotional content"], foundingDate: "2026-09", foundingLocation: { "@type": "Country", name: "Jordan" }, address: { "@type": "PostalAddress", addressCountry: "JO" }, founder: { "@id": `${SITE_URL}/#ahmed-akour` }, email: "akour@sort3d.space", contactPoint: { "@type": "ContactPoint", contactType: "product and early access enquiries", email: "akour@sort3d.space", availableLanguage: ["English", "Arabic"] }, sameAs: ["https://habibiapps.com/", "https://www.linkedin.com/in/akour/", "https://github.com/akour", "https://github.com/akour/sorted"] };
